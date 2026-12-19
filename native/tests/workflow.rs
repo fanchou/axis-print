@@ -107,7 +107,7 @@ fn external_programs() {
     ] {
         let j = Job::simulation(code, &Profile::default()).unwrap();
         verify(&j);
-        assert_eq!(j.code.join("\n").trim(), code.trim());
+        assert_eq!(j.code.join("\n").trim(), code.replace("\r\n", "\n").trim());
     }
 }
 
