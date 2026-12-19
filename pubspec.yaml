@@ -1,0 +1,26 @@
+name: axis_print
+description: 多头熔融沉积仿真
+publish_to: none
+version: 1.10.0+17
+environment:
+  sdk: ^3.10.0
+dependencies:
+  flutter_localizations:
+    sdk: flutter
+  ffi: ^2.1.4
+  file_selector: ^1.0.3
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/gallery/
+    - assets/sculptures/
+    - examples/bridge.stl
+    - examples/cantilever.stl
+    - examples/four-post.stl
+    - examples/straight-wall.stl

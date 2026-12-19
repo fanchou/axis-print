@@ -1,0 +1,232 @@
+{
+  "engineSha256": "77b1ea25724a36e95b57316a9b4c634955dc4c71ca47a4320e87ea6406eb519c",
+  "baseline": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G1 E5 F300": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "M600": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [
+      [
+        5,
+        "\u672a\u8bc6\u522b\u7684\u6307\u4ee4\uff0c\u5df2\u5ffd\u7565"
+      ]
+    ],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "M0": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [
+      [
+        5,
+        "\u672a\u8bc6\u522b\u7684\u6307\u4ee4\uff0c\u5df2\u5ffd\u7565"
+      ]
+    ],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G0 X350": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      350.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [
+      [
+        5,
+        "\u8fd0\u52a8\u8d85\u51fa\u6210\u578b\u7a7a\u95f4"
+      ]
+    ],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G28 X": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G1 X10 (test) Y25 E1": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      10.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G1 X10 Y25 E1": {
+    "used_mm3": 4.810564041137695,
+    "pos": [
+      10.0,
+      25.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G0 Z325\nT1": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      325.0
+    ],
+    "warnings": [
+      [
+        6,
+        "\u6362\u5934\u907f\u8ba9\u9ad8\u5ea6\u4e0d\u8db3"
+      ],
+      [
+        6,
+        "\u5269\u4f59 Z \u884c\u7a0b\u4e0d\u8db3\uff0c\u6536\u5c3e\u65f6\u4fdd\u6301 XY \u4f4d\u7f6e"
+      ]
+    ],
+    "swaps": 1,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "G0 Z1\nT1": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      1.0
+    ],
+    "warnings": [],
+    "swaps": 1,
+    "final": "\u5df2\u5b8c\u6210"
+  },
+  "segments_1": {
+    "duration_s": 1.003999948501587,
+    "used_mm3": 12.026410102844238,
+    "warnings": 0
+  },
+  "segments_100": {
+    "duration_s": 1.4000000432133675,
+    "used_mm3": 12.026409715414047,
+    "warnings": 0
+  },
+  "segments_1000": {
+    "duration_s": 4.00000000372529,
+    "used_mm3": 12.026410460472107,
+    "warnings": 0
+  },
+  "dock": {
+    "input": "M109 S210\nM83\nG0 X75 Y99 Z0.2 F1200\nG0 Z0.2\nG1 X83 E0.25\nG0 Z0.4\nG1 X75 E0.25\nG0 Z0.6\nG1 X83 E0.25\nG0 Z0.8\nG1 X75 E0.25\nG0 Z1.0\nG1 X83 E0.25\nG0 Z1.2\nG1 X75 E0.25\nG0 Z1.4\nG1 X83 E0.25\nG0 Z1.6\nG1 X75 E0.25\nG0 Z1.8\nG1 X83 E0.25\nG0 Z2.0\nG1 X75 E0.25\nG0 Z2.2\nG1 X83 E0.25\nG0 Z2.4\nG1 X75 E0.25\nG0 Z2.6\nG1 X83 E0.25\nG0 Z2.8\nG1 X75 E0.25\nG0 Z3.0\nG1 X83 E0.25\nG0 Z5\nG0 X145 Y179\nG0 Z0.2\nT1\n",
+    "pos": [
+      78.99999237060547,
+      98.99999237060547,
+      2.6000001430511475
+    ],
+    "step": "\u5f52\u8fd8\u6253\u5370\u5934",
+    "warningCount": 0,
+    "warnings": []
+  },
+  "empty": {
+    "tool": 0,
+    "cycle": {
+      "empty": true,
+      "from": 0,
+      "index": 0,
+      "kind": "swap",
+      "left": 3.950000000000003,
+      "phase": 3,
+      "progress": 0.3416666666666654,
+      "to": 1
+    }
+  },
+  "zeroStockReport": {
+    "keys": [
+      "extra",
+      "info",
+      "name",
+      "note",
+      "profile",
+      "state"
+    ],
+    "mode": "\u5df2\u5b8c\u6210",
+    "grams": 0,
+    "used_mm3": 2.4052820205688477
+  },
+  "zeroStockPlayback": {
+    "empty": 0,
+    "mode": "\u6324\u51fa",
+    "used_mm3": 0.0
+  },
+  "openSTL": {
+    "layers": 5,
+    "warnings": [],
+    "count": 0,
+    "span": [
+      12.0,
+      12.0,
+      1.0
+    ]
+  },
+  "render": [
+    {
+      "size": [
+        1024,
+        576
+      ],
+      "fast": true,
+      "segments": 668951,
+      "first_ms": 79.84,
+      "median_ms": 21.564999999999998,
+      "p95_ms": 25.57,
+      "maximum_ms": 26.58,
+      "measured_frames": 60
+    },
+    {
+      "size": [
+        2560,
+        1440
+      ],
+      "fast": false,
+      "segments": 668951,
+      "first_ms": 28.95,
+      "median_ms": 29.625,
+      "p95_ms": 33.38,
+      "maximum_ms": 34.46,
+      "measured_frames": 60
+    }
+  ]
+}

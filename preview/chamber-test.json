@@ -1,0 +1,69 @@
+[
+  {
+    "task": "reject & cancel",
+    "elapsedMs": 51,
+    "frames": 3
+  },
+  {
+    "task": "dialogs",
+    "count": 6,
+    "elapsedMs": 3661,
+    "frames": 8
+  },
+  {
+    "task": "scroll / zoom / 7 cameras / 4 tabs / seek",
+    "iterations": 224,
+    "updates": 220,
+    "elapsedMs": 7959,
+    "frames": 228
+  },
+  {
+    "task": "live scrub",
+    "requests": 240,
+    "updatesDuringDrag": 148,
+    "elapsedMs": 9716,
+    "frames": 378
+  },
+  {
+    "task": "manual and auto tool change",
+    "view": "腔内",
+    "cameraPreserved": true,
+    "manual": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "auto": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elapsedMs": 18911,
+    "frames": 1170
+  },
+  {
+    "task": "rack front / inside / section / front at same time",
+    "result": "PASS",
+    "elapsedMs": 20708,
+    "frames": 1199
+  },
+  {
+    "task": "seek all phases and restore workpiece camera",
+    "result": "PASS",
+    "errors": [],
+    "elapsedMs": 20708,
+    "frames": 1199
+  }
+]

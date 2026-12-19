@@ -1,0 +1,278 @@
+{
+  "engineSha256": "e46a3ff63400dabddbee17e5f8dacba68d16721241f40a01faee105bcea5b45a",
+  "bridge": {
+    "base": {
+      "warnings": 9,
+      "seconds": 792.2903216981795,
+      "segments": 6429,
+      "volume": 5443.679005235899,
+      "support": 0.0,
+      "paths": 0,
+      "supportSeconds": 0.0,
+      "peaks": [
+        153.59519958496094,
+        12.0,
+        84.0
+      ],
+      "counts": [
+        4206,
+        0,
+        1217
+      ],
+      "outside": 0
+    },
+    "supported": {
+      "warnings": 0,
+      "seconds": 1076.8550711197313,
+      "segments": 9177,
+      "volume": 8956.751847237814,
+      "support": 3513.072842001915,
+      "paths": 1374,
+      "supportSeconds": 292.81720399297774,
+      "peaks": [
+        153.59519958496094,
+        12.0,
+        84.0
+      ],
+      "counts": [
+        5580,
+        0,
+        1273
+      ],
+      "outside": 0
+    },
+    "retract": {
+      "warnings": 0,
+      "seconds": 1200.9732065459248,
+      "segments": 13631,
+      "volume": 8956.751847237814,
+      "support": 3513.072842001915,
+      "paths": 1374,
+      "supportSeconds": 349.05213827453554,
+      "peaks": [
+        153.59519958496094,
+        12.0,
+        10.0
+      ],
+      "counts": [
+        5580,
+        0,
+        0
+      ],
+      "outside": 0
+    }
+  },
+  "cantilever": {
+    "base": {
+      "warnings": 14,
+      "seconds": 484.6259695579065,
+      "segments": 3602,
+      "volume": 3649.888179872185,
+      "support": 0.0,
+      "paths": 0,
+      "supportSeconds": 0.0,
+      "peaks": [
+        153.59519958496094,
+        11.0,
+        83.0
+      ],
+      "counts": [
+        2250,
+        0,
+        85
+      ],
+      "outside": 0
+    },
+    "supported": {
+      "warnings": 0,
+      "seconds": 694.7189002073137,
+      "segments": 5620,
+      "volume": 6162.085797641426,
+      "support": 2512.1976177692413,
+      "paths": 1009,
+      "supportSeconds": 205.7595135467127,
+      "peaks": [
+        153.59519958496094,
+        11.0,
+        83.0
+      ],
+      "counts": [
+        3259,
+        0,
+        217
+      ],
+      "outside": 0
+    },
+    "retract": {
+      "warnings": 0,
+      "seconds": 747.6655677667586,
+      "segments": 7520,
+      "volume": 6162.085797641426,
+      "support": 2512.1976177692413,
+      "paths": 1009,
+      "supportSeconds": 248.95284760836512,
+      "peaks": [
+        153.59519958496094,
+        11.0,
+        10.0
+      ],
+      "counts": [
+        3259,
+        0,
+        0
+      ],
+      "outside": 0
+    }
+  },
+  "four-post": {
+    "base": {
+      "warnings": 36,
+      "seconds": 1380.3152777302312,
+      "segments": 12975,
+      "volume": 8500.444934219122,
+      "support": 0.0,
+      "paths": 0,
+      "supportSeconds": 0.0,
+      "peaks": [
+        143.39505004882812,
+        13.0,
+        84.0
+      ],
+      "counts": [
+        8754,
+        0,
+        3912
+      ],
+      "outside": 0
+    },
+    "supported": {
+      "warnings": 0,
+      "seconds": 2459.9133811920183,
+      "segments": 24197,
+      "volume": 16187.632849276066,
+      "support": 7687.187915056944,
+      "paths": 5611,
+      "supportSeconds": 1082.1378546189517,
+      "peaks": [
+        153.30227661132812,
+        13.0,
+        84.0
+      ],
+      "counts": [
+        14365,
+        0,
+        7305
+      ],
+      "outside": 0
+    },
+    "retract": {
+      "warnings": 0,
+      "seconds": 2903.1048553317087,
+      "segments": 40101,
+      "volume": 16187.632849276066,
+      "support": 7687.187915056944,
+      "paths": 5611,
+      "supportSeconds": 1306.4645250681788,
+      "peaks": [
+        153.30227661132812,
+        13.0,
+        10.0
+      ],
+      "counts": [
+        14365,
+        0,
+        0
+      ],
+      "outside": 0
+    }
+  },
+  "straight-wall": {
+    "base": {
+      "warnings": 0,
+      "seconds": 429.97327466355637,
+      "segments": 2991,
+      "volume": 2983.904050093144,
+      "support": 0.0,
+      "paths": 0,
+      "supportSeconds": 0.0,
+      "peaks": [
+        153.3355255126953,
+        9.0,
+        77.0
+      ],
+      "counts": [
+        1842,
+        0,
+        50
+      ],
+      "outside": 0
+    },
+    "supported": {
+      "warnings": 0,
+      "seconds": 429.97327466355637,
+      "segments": 2991,
+      "volume": 2983.904050093144,
+      "support": 0.0,
+      "paths": 0,
+      "supportSeconds": 0.0,
+      "peaks": [
+        153.3355255126953,
+        9.0,
+        77.0
+      ],
+      "counts": [
+        1842,
+        0,
+        50
+      ],
+      "outside": 0
+    },
+    "retract": {
+      "warnings": 0,
+      "seconds": 435.49087475659326,
+      "segments": 3189,
+      "volume": 2983.904050093144,
+      "support": 0.0,
+      "paths": 0,
+      "supportSeconds": 0.0,
+      "peaks": [
+        153.3355255126953,
+        9.0,
+        9.0
+      ],
+      "counts": [
+        1842,
+        0,
+        0
+      ],
+      "outside": 0
+    }
+  },
+  "fan": {
+    "off": [
+      196.5611114501953,
+      10.0,
+      10.0
+    ],
+    "full": [
+      145.45863342285156,
+      12.0,
+      10.0
+    ],
+    "fullABS": [
+      145.45863342285156,
+      63.0,
+      0.0
+    ]
+  },
+  "roundTrip": {
+    "stock": "PETG",
+    "segments": 13631,
+    "project": true,
+    "recoveredAt": 11910,
+    "completed": true,
+    "report": true,
+    "gcode": true,
+    "retractions": 2227
+  }
+}

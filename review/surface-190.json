@@ -1,0 +1,257 @@
+{
+  "engine": "56ac195b5f1087124801c17d6e2d53fb0a98ffebedea176781358520ba697fa8",
+  "samples": {
+    "halo.stl": {
+      "fixed": {
+        "layers": 363,
+        "usage": [
+          8323.179557371506,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 99206,
+        "total": 1570.0060682897547,
+        "count": 0,
+        "blocked": false,
+        "gcode": "1d1e453009541527a4818348f86d088d3a6d634bce0ca00da5896803bd6d277a"
+      }
+    },
+    "gyre.stl": {
+      "fixed": {
+        "layers": 226,
+        "usage": [
+          18950.078972379622,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 318688,
+        "total": 3832.3360180403706,
+        "count": 0,
+        "blocked": false,
+        "gcode": "efde52fa5025a10eba9e2437249f71e71a10ca822611afcb67de97a032ac7c27"
+      }
+    },
+    "wyrm.stl": {
+      "fixed": {
+        "layers": 347,
+        "usage": [
+          17670.737008797558,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 81156,
+        "total": 2013.7337608341368,
+        "count": 0,
+        "blocked": false,
+        "gcode": "602d92b6a6db420e78e688ed065bbf28829ff1f3c47a2a7d5ff9736f581bb902"
+      }
+    },
+    "bloom.stl": {
+      "fixed": {
+        "layers": 194,
+        "usage": [
+          21291.378153116835,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 210615,
+        "total": 4500.514262868278,
+        "count": 0,
+        "blocked": false,
+        "gcode": "343c12b12b3213fed641e99d3ce13623517bf7cd9a31a53ee4981d556356f6c3"
+      }
+    },
+    "citadel.stl": {
+      "fixed": {
+        "layers": 385,
+        "usage": [
+          29605.437637224168,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 332080,
+        "total": 3536.455871554952,
+        "count": 0,
+        "blocked": false,
+        "gcode": "b7a8775be3c4bedb45410ef8bf7420025248f1fe966535b6fbabe2d374b251df"
+      }
+    },
+    "knot.stl": {
+      "fixed": {
+        "layers": 168,
+        "usage": [
+          19718.43719687304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 132598,
+        "total": 2765.368861607287,
+        "count": 0,
+        "blocked": false,
+        "gcode": "369a5ca19475db0a1dd730a57fcd7237c9fdee6abab861f8499e9db8c5452473"
+      }
+    },
+    "nautilus.stl": {
+      "fixed": {
+        "layers": 297,
+        "usage": [
+          10521.80313284423,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 72162,
+        "total": 1300.0418749312503,
+        "count": 0,
+        "blocked": false,
+        "gcode": "ea2d75ddafd405267d7fc0f001bd437098cd0f75ed7d38df79fa5ffe9a573643"
+      }
+    },
+    "rocket.stl": {
+      "fixed": {
+        "layers": 334,
+        "usage": [
+          8430.910651322905,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 93051,
+        "total": 1094.3884445538342,
+        "count": 0,
+        "blocked": false,
+        "gcode": "3f9cb6270c580292db06f9192f73e731bb16f3bea9ac80d97909eb240d41b70e"
+      }
+    },
+    "medusa.stl": {
+      "fixed": {
+        "layers": 325,
+        "usage": [
+          23948.494015897377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 191128,
+        "total": 3459.36000700187,
+        "count": 0,
+        "blocked": false,
+        "gcode": "e5f13c037d00dc6282c87ae561f3c9d95a8e6372a0677b8cfcd4f04cd8f7cde7"
+      }
+    },
+    "lantern.stl": {
+      "fixed": {
+        "layers": 335,
+        "usage": [
+          13136.323057782036,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 192245,
+        "total": 3019.0746551180027,
+        "count": 0,
+        "blocked": false,
+        "gcode": "7d466c11a38e6669fb3fcd2dc42d10120a74be0a75cd32cf321232d04140d09e"
+      }
+    },
+    "scarab.stl": {
+      "fixed": {
+        "layers": 166,
+        "usage": [
+          8011.6584327488235,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 65836,
+        "total": 1488.6625093746252,
+        "count": 0,
+        "blocked": false,
+        "gcode": "b1754fc57f72842afc86823f218305454261bbf7624b09db8fe74930ca33f472"
+      }
+    },
+    "octo.stl": {
+      "fixed": {
+        "layers": 181,
+        "usage": [
+          13942.691491814752,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "segments": 74289,
+        "total": 1972.6252332243857,
+        "count": 0,
+        "blocked": false,
+        "gcode": "4158402e91349341e1f7add59139380785785538a4b3903e11d9a9ee7bd3f66a"
+      }
+    }
+  }
+}

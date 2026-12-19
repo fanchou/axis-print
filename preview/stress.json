@@ -1,0 +1,230 @@
+[
+  {
+    "task": "reject & cancel",
+    "elapsedMs": 45,
+    "frames": 3
+  },
+  {
+    "task": "dialogs",
+    "count": 6,
+    "elapsedMs": 3655,
+    "frames": 8
+  },
+  {
+    "task": "scroll / zoom / 7 cameras / 4 tabs / seek",
+    "iterations": 224,
+    "updates": 221,
+    "elapsedMs": 7943,
+    "frames": 229
+  },
+  {
+    "task": "live scrub",
+    "requests": 240,
+    "updatesDuringDrag": 151,
+    "elapsedMs": 9710,
+    "frames": 382
+  },
+  {
+    "task": "manual and auto tool change",
+    "manual": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "auto": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elapsedMs": 18897,
+    "frames": 1313
+  },
+  {
+    "task": "door / exhaustion / reset",
+    "stoppedAtGrams": 0.009999999997615815,
+    "elapsedMs": 19662,
+    "frames": 1377
+  },
+  {
+    "model": "螺旋花器",
+    "layers": 633,
+    "segments": 183659,
+    "changes": 9,
+    "warnings": 0,
+    "simulatedSeconds": 5315.30375007307,
+    "playbackMs": 10426,
+    "updates": 763,
+    "end": "已完成",
+    "elapsedMs": 39855,
+    "frames": 3043
+  },
+  {
+    "model": "辐条传动轮",
+    "layers": 225,
+    "segments": 195335,
+    "changes": 3,
+    "warnings": 0,
+    "simulatedSeconds": 8746.71806908492,
+    "playbackMs": 17127,
+    "updates": 1103,
+    "end": "已完成",
+    "elapsedMs": 57745,
+    "frames": 4147
+  },
+  {
+    "model": "九头色阶塔",
+    "layers": 375,
+    "segments": 108829,
+    "changes": 8,
+    "warnings": 0,
+    "simulatedSeconds": 2446.601306480357,
+    "playbackMs": 4819,
+    "updates": 493,
+    "end": "已完成",
+    "elapsedMs": 62987,
+    "frames": 4641
+  },
+  {
+    "model": "柔性波纹套",
+    "layers": 150,
+    "segments": 43535,
+    "changes": 3,
+    "warnings": 0,
+    "simulatedSeconds": 1856.152666945942,
+    "playbackMs": 3661,
+    "updates": 374,
+    "end": "已完成",
+    "elapsedMs": 66972,
+    "frames": 5016
+  },
+  {
+    "model": "离心叶轮",
+    "layers": 190,
+    "segments": 354073,
+    "changes": 2,
+    "warnings": 0,
+    "simulatedSeconds": 6075.843960921279,
+    "playbackMs": 12057,
+    "updates": 1058,
+    "end": "已完成",
+    "elapsedMs": 79710,
+    "frames": 6075
+  },
+  {
+    "model": "海岸灯塔",
+    "layers": 613,
+    "segments": 282739,
+    "changes": 167,
+    "warnings": 0,
+    "simulatedSeconds": 5262.498016124092,
+    "playbackMs": 10432,
+    "updates": 936,
+    "end": "已完成",
+    "elapsedMs": 90753,
+    "frames": 7012
+  },
+  {
+    "model": "交织灯罩",
+    "layers": 467,
+    "segments": 668951,
+    "changes": 2,
+    "warnings": 0,
+    "simulatedSeconds": 8008.578899895771,
+    "playbackMs": 15861,
+    "updates": 1169,
+    "end": "已完成",
+    "elapsedMs": 107726,
+    "frames": 8182
+  },
+  {
+    "model": "人字齿行星轮组",
+    "layers": 80,
+    "segments": 425199,
+    "changes": 239,
+    "warnings": 0,
+    "simulatedSeconds": 10251.277087151859,
+    "playbackMs": 20194,
+    "updates": 1528,
+    "end": "已完成",
+    "elapsedMs": 128852,
+    "frames": 9711
+  },
+  {
+    "model": "穹顶回廊",
+    "layers": 533,
+    "segments": 474124,
+    "changes": 2,
+    "warnings": 0,
+    "simulatedSeconds": 8578.50169799663,
+    "playbackMs": 16950,
+    "updates": 1357,
+    "end": "已完成",
+    "elapsedMs": 146686,
+    "frames": 11069
+  },
+  {
+    "model": "九色山脊沙盘",
+    "layers": 116,
+    "segments": 37739,
+    "changes": 8,
+    "warnings": 0,
+    "simulatedSeconds": 8171.669226227324,
+    "playbackMs": 16330,
+    "updates": 1421,
+    "end": "已完成",
+    "elapsedMs": 163429,
+    "frames": 12491
+  },
+  {
+    "model": "九色蜂巢收纳盒",
+    "layers": 204,
+    "segments": 45168,
+    "changes": 1090,
+    "warnings": 0,
+    "simulatedSeconds": 9788.270554097697,
+    "playbackMs": 19304,
+    "updates": 1508,
+    "end": "已完成",
+    "elapsedMs": 183764,
+    "frames": 14005
+  },
+  {
+    "model": "三色苹果",
+    "layers": 713,
+    "segments": 317335,
+    "changes": 378,
+    "warnings": 0,
+    "simulatedSeconds": 6405.0072729161975,
+    "playbackMs": 12548,
+    "updates": 988,
+    "end": "已完成",
+    "elapsedMs": 197009,
+    "frames": 14994
+  },
+  {
+    "task": "finish / reopen / rebuild from snapshot",
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "errors": [],
+    "result": "PASS",
+    "elapsedMs": 201167,
+    "frames": 15162
+  }
+]

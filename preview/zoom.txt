@@ -1,0 +1,7 @@
+view 4 zoom 15.0 updated 16 frames in 516 ms
+view 4 zoom 0.18 updated 25 frames in 682 ms
+view 0 zoom 15.0 updated 16 frames in 507 ms
+view 0 zoom 0.18 updated 25 frames in 695 ms
+view 2 zoom 15.0 updated 16 frames in 510 ms
+view 2 zoom 0.18 updated 25 frames in 681 ms
+completed 713 layers in 1003 updates, simulated 6405.0072729161975 seconds, 0 warnings

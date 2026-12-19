@@ -1,0 +1,132 @@
+[
+  {
+    "task": "reject & cancel",
+    "elapsedMs": 38,
+    "frames": 3
+  },
+  {
+    "task": "dialogs",
+    "count": 6,
+    "elapsedMs": 3535,
+    "frames": 8
+  },
+  {
+    "task": "scroll / zoom / 7 cameras / 4 tabs / seek",
+    "iterations": 224,
+    "updates": 203,
+    "elapsedMs": 7736,
+    "frames": 211
+  },
+  {
+    "task": "manual and auto tool change",
+    "manual": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "auto": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elapsedMs": 16886,
+    "frames": 1175
+  },
+  {
+    "task": "door / exhaustion / reset",
+    "stoppedAtGrams": 0.009999999997615815,
+    "elapsedMs": 17631,
+    "frames": 1246
+  },
+  {
+    "model": "螺旋花器",
+    "layers": 633,
+    "segments": 183659,
+    "changes": 9,
+    "warnings": 0,
+    "simulatedSeconds": 5315.30375007307,
+    "playbackMs": 10416,
+    "updates": 896,
+    "end": "已完成",
+    "elapsedMs": 37804,
+    "frames": 3175
+  },
+  {
+    "model": "辐条传动轮",
+    "layers": 225,
+    "segments": 195335,
+    "changes": 3,
+    "warnings": 0,
+    "simulatedSeconds": 8746.71806908492,
+    "playbackMs": 17119,
+    "updates": 1641,
+    "end": "已完成",
+    "elapsedMs": 55579,
+    "frames": 4819
+  },
+  {
+    "model": "九头色阶塔",
+    "layers": 375,
+    "segments": 108829,
+    "changes": 8,
+    "warnings": 0,
+    "simulatedSeconds": 2446.601306480357,
+    "playbackMs": 4811,
+    "updates": 461,
+    "end": "已完成",
+    "elapsedMs": 60835,
+    "frames": 5283
+  },
+  {
+    "model": "柔性波纹套",
+    "layers": 150,
+    "segments": 43535,
+    "changes": 3,
+    "warnings": 0,
+    "simulatedSeconds": 1856.152666945942,
+    "playbackMs": 3657,
+    "updates": 351,
+    "end": "已完成",
+    "elapsedMs": 64851,
+    "frames": 5637
+  },
+  {
+    "model": "三色苹果",
+    "layers": 713,
+    "segments": 317335,
+    "changes": 378,
+    "warnings": 0,
+    "simulatedSeconds": 6405.0072729161975,
+    "playbackMs": 12537,
+    "updates": 1111,
+    "end": "已完成",
+    "elapsedMs": 78016,
+    "frames": 6749
+  },
+  {
+    "task": "finish / reopen",
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "errors": [],
+    "result": "PASS",
+    "elapsedMs": 81418,
+    "frames": 6963
+  }
+]

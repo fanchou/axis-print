@@ -1,0 +1,12 @@
+1216x744 view 0 median 5.0ms max 7.5ms
+1216x744 view 1 median 4.9ms max 6.5ms
+1216x744 view 2 median 4.4ms max 6.4ms
+1216x744 view 4 median 4.9ms max 7.0ms
+1856x1134 view 0 median 6.9ms max 9.4ms
+1856x1134 view 1 median 6.0ms max 8.9ms
+1856x1134 view 2 median 5.9ms max 7.5ms
+1856x1134 view 4 median 6.2ms max 8.5ms
+3456x1312 view 0 median 11.4ms max 14.8ms
+3456x1312 view 1 median 8.9ms max 11.4ms
+3456x1312 view 2 median 8.9ms max 11.1ms
+3456x1312 view 4 median 10.4ms max 13.1ms

@@ -1,0 +1,15 @@
+; Simulation only. Circular extrusion with relative IJ centres.
+G21
+G17
+G90
+M83
+M109 S215
+G0 X225 Y160 Z0.2 F18000
+G3 I-60 J0 E13.8 F4200
+G0 X224.56
+G3 I-59.56 J0 E13.7
+G0 X225 Z0.4
+G2 I-60 J0 E13.8
+G0 X224.56
+G2 I-59.56 J0 E13.7
+G0 Z2

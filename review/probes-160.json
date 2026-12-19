@@ -1,0 +1,336 @@
+{
+  "engineSha256": "ff23ab5ad7ffb5ca0a96d316469129f68347e962aaf272204cb848ab5707ca1c",
+  "baseline": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "G1 E5 F300": {
+    "used_mm3": 14.431692123413086,
+    "pos": [
+      30.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "M600": "\u7b2c 5 \u884c\u9700\u8981\u6682\u505c\u6216\u6362\u6599\u786e\u8ba4\uff0c\u5f53\u524d\u65e0\u6cd5\u81ea\u52a8\u6267\u884c\uff1aM600",
+  "M0": "\u7b2c 5 \u884c\u9700\u8981\u6682\u505c\u6216\u6362\u6599\u786e\u8ba4\uff0c\u5f53\u524d\u65e0\u6cd5\u81ea\u52a8\u6267\u884c\uff1aM0",
+  "G0 X350": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      350.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [
+      [
+        5,
+        "\u8fd0\u52a8\u8d85\u51fa\u6210\u578b\u7a7a\u95f4\uff0c\u4ec5\u53ef\u9884\u89c8"
+      ]
+    ],
+    "swaps": 0,
+    "final": "\u9884\u68c0\u672a\u901a\u8fc7"
+  },
+  "G28 X": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      0.0,
+      10.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "G1 X10 (test) Y25 E1": {
+    "used_mm3": 4.810564041137695,
+    "pos": [
+      10.0,
+      25.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "G1 X10 Y25 E1": {
+    "used_mm3": 4.810564041137695,
+    "pos": [
+      10.0,
+      25.0,
+      0.20000000298023224
+    ],
+    "warnings": [],
+    "swaps": 0,
+    "final": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "G0 Z325\nT1": "\u7b2c 6 \u884c\u6362\u5934\u907f\u8ba9\u9ad8\u5ea6\u4e0d\u8db3\uff0c\u65e0\u6cd5\u5b89\u5168\u6362\u5934",
+  "G0 Z1\nT1": {
+    "used_mm3": 2.4052820205688477,
+    "pos": [
+      30.0,
+      10.0,
+      1.0
+    ],
+    "warnings": [],
+    "swaps": 1,
+    "final": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "segments_1": {
+    "duration_s": 1.0028799772262573,
+    "used_mm3": 12.026410102844238,
+    "warnings": 0
+  },
+  "segments_100": {
+    "duration_s": 1.002879912033677,
+    "used_mm3": 12.026409715414047,
+    "warnings": 0
+  },
+  "segments_1000": {
+    "duration_s": 1.0028799716383219,
+    "used_mm3": 12.026410460472107,
+    "warnings": 0
+  },
+  "dock": {
+    "input": "M109 S210\nM83\nG0 X75 Y99 Z0.2 F1200\nG0 Z0.2\nG1 X83 E0.25\nG0 Z0.4\nG1 X75 E0.25\nG0 Z0.6\nG1 X83 E0.25\nG0 Z0.8\nG1 X75 E0.25\nG0 Z1.0\nG1 X83 E0.25\nG0 Z1.2\nG1 X75 E0.25\nG0 Z1.4\nG1 X83 E0.25\nG0 Z1.6\nG1 X75 E0.25\nG0 Z1.8\nG1 X83 E0.25\nG0 Z2.0\nG1 X75 E0.25\nG0 Z2.2\nG1 X83 E0.25\nG0 Z2.4\nG1 X75 E0.25\nG0 Z2.6\nG1 X83 E0.25\nG0 Z2.8\nG1 X75 E0.25\nG0 Z3.0\nG1 X83 E0.25\nG0 Z5\nG0 X145 Y179\nG0 Z0.2\nT1\n",
+    "pos": [
+      78.99999237060547,
+      98.99999237060547,
+      5.400000095367432
+    ],
+    "step": "\u5f52\u8fd8\u6253\u5370\u5934",
+    "warningCount": 0,
+    "warnings": []
+  },
+  "empty": {
+    "tool": 0,
+    "cycle": {
+      "down": 1.0,
+      "empty": true,
+      "from": 0,
+      "index": 0,
+      "kind": "swap",
+      "left": 3.9499999999999957,
+      "lock": 0.0,
+      "phase": 3,
+      "progress": 0.3416666666666666,
+      "to": 1
+    }
+  },
+  "zeroStockReport": {
+    "keys": [
+      "execution",
+      "extra",
+      "info",
+      "name",
+      "note",
+      "profile",
+      "projectedRemainingGrams",
+      "state",
+      "status"
+    ],
+    "mode": "\u9884\u89c8\u7ed3\u675f",
+    "grams": 0,
+    "used_mm3": 2.4052820205688477,
+    "status": "\u9884\u89c8",
+    "execution": {
+      "changer": {
+        "armed": null,
+        "hold": null,
+        "last": null,
+        "recovered": 0
+      },
+      "doorOpen": false,
+      "emptyTool": null,
+      "fault": "",
+      "remainingGrams": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "through": 0.0,
+      "usedMm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "zeroStockPlayback": {
+    "empty": 0,
+    "mode": "\u6324\u51fa",
+    "used_mm3": 0.0
+  },
+  "executionCases": {
+    "afterSkip": "\u9884\u89c8\u7ed3\u675f",
+    "afterReopen": "\u9884\u89c8\u7ed3\u675f",
+    "reports": {
+      "completed": "\u4eff\u771f\u5b8c\u6210",
+      "fault": "\u8054\u9501\u6682\u505c",
+      "door": "\u8054\u9501\u6682\u505c"
+    }
+  },
+  "interlocks": {
+    "return": {
+      "hold": {
+        "attempts": 0,
+        "from": 0,
+        "gate": "return",
+        "index": 0,
+        "injected": true,
+        "label": "\u65e7\u5934\u672a\u5230\u4f4d",
+        "line": 5,
+        "pin": 1.0,
+        "rack": 1.0,
+        "restored": false,
+        "signalOk": false,
+        "time": 40.98789963424206,
+        "to": 1,
+        "tool": 0
+      },
+      "position": [
+        13.0,
+        -42.0,
+        2.6000001430511475
+      ],
+      "paused": "\u8054\u9501\u6682\u505c",
+      "recovered": "\u4eff\u771f\u5b8c\u6210"
+    },
+    "identity": {
+      "hold": {
+        "attempts": 0,
+        "from": 0,
+        "gate": "identity",
+        "index": 0,
+        "injected": true,
+        "label": "\u76ee\u6807\u5934\u8eab\u4efd\u4e0d\u7b26",
+        "line": 5,
+        "pin": 0.0,
+        "rack": 1.0,
+        "readId": 0,
+        "restored": false,
+        "signalOk": false,
+        "time": 43.18789963424206,
+        "to": 1,
+        "tool": 1
+      },
+      "position": [
+        51.0,
+        19.0,
+        2.6000001430511475
+      ],
+      "paused": "\u8054\u9501\u6682\u505c",
+      "recovered": "\u4eff\u771f\u5b8c\u6210"
+    },
+    "lock": {
+      "hold": {
+        "attempts": 0,
+        "from": 0,
+        "gate": "lock",
+        "index": 0,
+        "injected": true,
+        "label": "\u9501\u9500\u884c\u7a0b\u5f02\u5e38",
+        "line": 5,
+        "pin": 0.5,
+        "rack": 1.0,
+        "restored": false,
+        "signalOk": false,
+        "time": 43.862899634242055,
+        "to": 1,
+        "tool": 1
+      },
+      "position": [
+        51.0,
+        -42.0,
+        2.6000001430511475
+      ],
+      "paused": "\u8054\u9501\u6682\u505c",
+      "recovered": "\u4eff\u771f\u5b8c\u6210"
+    },
+    "thermal": {
+      "hold": {
+        "attempts": 0,
+        "from": 0,
+        "gate": "thermal",
+        "index": 0,
+        "injected": true,
+        "label": "\u6e29\u5ea6\u4fe1\u53f7\u4e22\u5931",
+        "line": 5,
+        "pin": 1.0,
+        "rack": 1.0,
+        "restored": false,
+        "signalOk": false,
+        "time": 44.13789963424205,
+        "to": 1,
+        "tool": 1
+      },
+      "position": [
+        51.0,
+        -42.0,
+        2.6000001430511475
+      ],
+      "paused": "\u8054\u9501\u6682\u505c",
+      "recovered": "\u4eff\u771f\u5b8c\u6210"
+    }
+  },
+  "openSTL": "STL \u7f51\u683c\u672a\u901a\u8fc7\u68c0\u67e5\uff0c\u5f00\u53e3\u8fb9 8 \u6761\uff0c\u975e\u6d41\u5f62\u8fb9 0 \u6761\u3002\u8bf7\u4fee\u590d\u540e\u518d\u5bfc\u5165",
+  "examples": {
+    "apple.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "beacon.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "honeycomb.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "impeller.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "lattice.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "planetary.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "rotunda.aprint": "\u9884\u89c8\u7ed3\u675f",
+    "terrain.aprint": "\u9884\u89c8\u7ed3\u675f"
+  },
+  "render": [
+    {
+      "size": [
+        1024,
+        576
+      ],
+      "fast": true,
+      "segments": 668951,
+      "first_ms": 77.35,
+      "median_ms": 19.310000000000002,
+      "p95_ms": 21.83,
+      "maximum_ms": 23.69,
+      "measured_frames": 60
+    },
+    {
+      "size": [
+        2560,
+        1440
+      ],
+      "fast": false,
+      "segments": 668951,
+      "first_ms": 30.8,
+      "median_ms": 27.17,
+      "p95_ms": 31.13,
+      "maximum_ms": 32.51,
+      "measured_frames": 60
+    }
+  ]
+}

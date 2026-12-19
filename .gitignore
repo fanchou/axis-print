@@ -1,0 +1,18 @@
+.dart_tool/
+build/
+native/target/
+.flutter-plugins*
+.idea/
+*.iml
+*.log
+*.pdb
+*.zip
+*.dmg
+
+# Generated Flutter platform ephemeral artifacts
+windows/flutter/ephemeral/
+macos/Flutter/ephemeral/
+
+# Historical local verification captures (README screenshots live in docs/images/)
+preview/*.png
+preview/check.txt

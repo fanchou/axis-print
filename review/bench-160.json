@@ -1,0 +1,126 @@
+[
+  {
+    "version": "1.5.0",
+    "render": [
+      {
+        "size": [
+          1024,
+          576
+        ],
+        "fast": true,
+        "segments": 668951,
+        "first_ms": 591.61,
+        "median_ms": 21.979999999999997,
+        "p95_ms": 27.5,
+        "maximum_ms": 28.66,
+        "measured_frames": 60
+      },
+      {
+        "size": [
+          2560,
+          1440
+        ],
+        "fast": false,
+        "segments": 668951,
+        "first_ms": 33.91,
+        "median_ms": 29.4,
+        "p95_ms": 34.53,
+        "maximum_ms": 37.83,
+        "measured_frames": 60
+      }
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "render": [
+      {
+        "size": [
+          1024,
+          576
+        ],
+        "fast": true,
+        "segments": 668951,
+        "first_ms": 365.42,
+        "median_ms": 23.259999999999998,
+        "p95_ms": 28.39,
+        "maximum_ms": 30.58,
+        "measured_frames": 60
+      },
+      {
+        "size": [
+          2560,
+          1440
+        ],
+        "fast": false,
+        "segments": 668951,
+        "first_ms": 40.58,
+        "median_ms": 29.4,
+        "p95_ms": 34.73,
+        "maximum_ms": 35.71,
+        "measured_frames": 60
+      }
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "render": [
+      {
+        "size": [
+          1024,
+          576
+        ],
+        "fast": true,
+        "segments": 668951,
+        "first_ms": 398.0,
+        "median_ms": 13.035,
+        "p95_ms": 16.02,
+        "maximum_ms": 23.03,
+        "measured_frames": 60
+      },
+      {
+        "size": [
+          2560,
+          1440
+        ],
+        "fast": false,
+        "segments": 668951,
+        "first_ms": 24.68,
+        "median_ms": 18.115000000000002,
+        "p95_ms": 20.6,
+        "maximum_ms": 21.39,
+        "measured_frames": 60
+      }
+    ]
+  },
+  {
+    "version": "1.5.0",
+    "render": [
+      {
+        "size": [
+          1024,
+          576
+        ],
+        "fast": true,
+        "segments": 668951,
+        "first_ms": 367.83,
+        "median_ms": 12.0,
+        "p95_ms": 13.04,
+        "maximum_ms": 13.63,
+        "measured_frames": 60
+      },
+      {
+        "size": [
+          2560,
+          1440
+        ],
+        "fast": false,
+        "segments": 668951,
+        "first_ms": 24.46,
+        "median_ms": 17.11,
+        "p95_ms": 18.91,
+        "maximum_ms": 20.54,
+        "measured_frames": 60
+      }
+    ]
+  }
+]

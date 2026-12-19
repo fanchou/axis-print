@@ -1,0 +1,583 @@
+[
+  {
+    "task": "STL",
+    "fixture": "bridge",
+    "warnings": 0,
+    "segments": 13631,
+    "supportSegments": 1374,
+    "supportMm3": 3513.072842001915,
+    "usage": 8956.751847237814,
+    "result": "PASS",
+    "elapsedMs": 3689,
+    "frames": 187,
+    "renderRetries": 0
+  },
+  {
+    "task": "STL",
+    "fixture": "cantilever",
+    "warnings": 0,
+    "segments": 7520,
+    "supportSegments": 1009,
+    "supportMm3": 2512.1976177692413,
+    "usage": 6162.085797641426,
+    "result": "PASS",
+    "elapsedMs": 5599,
+    "frames": 288,
+    "renderRetries": 0
+  },
+  {
+    "task": "STL",
+    "fixture": "four-post",
+    "warnings": 0,
+    "segments": 40101,
+    "supportSegments": 5611,
+    "supportMm3": 7687.187915056944,
+    "usage": 16187.632849276066,
+    "result": "PASS",
+    "elapsedMs": 11768,
+    "frames": 696,
+    "renderRetries": 0
+  },
+  {
+    "task": "STL",
+    "fixture": "straight-wall",
+    "warnings": 0,
+    "segments": 3189,
+    "supportSegments": 0,
+    "supportMm3": 0.0,
+    "usage": 2983.904050093144,
+    "result": "PASS",
+    "elapsedMs": 13049,
+    "frames": 767,
+    "renderRetries": 0
+  },
+  {
+    "task": "calibration",
+    "before": {
+      "complete": true,
+      "end": 90.45701111600043,
+      "first": 5,
+      "grid": [
+        [
+          -0.029999999329447746,
+          0.029999999329447746,
+          0.09000000357627869,
+          0.1550000011920929,
+          0.2150000035762787
+        ],
+        [
+          -0.07999999821186066,
+          0.029999999329447746,
+          0.10999999940395355,
+          0.1550000011920929,
+          0.17000000178813934
+        ],
+        [
+          -0.125,
+          -0.0,
+          0.07999999821186066,
+          0.125,
+          0.125
+        ],
+        [
+          -0.17000000178813934,
+          -0.05999999865889549,
+          0.014999999664723873,
+          0.05999999865889549,
+          0.07999999821186066
+        ],
+        [
+          -0.2150000035762787,
+          -0.1550000011920929,
+          -0.09000000357627869,
+          -0.029999999329447746,
+          0.029999999329447746
+        ]
+      ],
+      "max": 0.2356363832950592,
+      "min": 0.029334142804145813,
+      "pass": false,
+      "peak": 0.17066586017608643,
+      "residual": [
+        [
+          0.19200000166893005,
+          0.11800000071525574,
+          0.08100000023841858
+        ],
+        [
+          0.03700000047683716,
+          0.11800000071525574,
+          -0.06199999898672104
+        ],
+        [
+          -0.11800000071525574,
+          0.11800000071525574,
+          0.08100000023841858
+        ],
+        [
+          0.19200000166893005,
+          0.014000000432133675,
+          -0.06199999898672104
+        ],
+        [
+          0.03700000047683716,
+          0.014000000432133675,
+          0.08100000023841858
+        ],
+        [
+          -0.11800000071525574,
+          0.014000000432133675,
+          -0.06199999898672104
+        ],
+        [
+          0.19200000166893005,
+          -0.09000000357627869,
+          0.08100000023841858
+        ],
+        [
+          0.03700000047683716,
+          -0.09000000357627869,
+          -0.06199999898672104
+        ],
+        [
+          -0.11800000071525574,
+          -0.09000000357627869,
+          0.08100000023841858
+        ]
+      ],
+      "risk": 2,
+      "samples": 37,
+      "used": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "xy": 0.2253619283437729
+    },
+    "after": {
+      "complete": true,
+      "end": 90.45701111600043,
+      "first": null,
+      "grid": [
+        [
+          -0.029999999329447746,
+          0.029999999329447746,
+          0.09000000357627869,
+          0.1550000011920929,
+          0.2150000035762787
+        ],
+        [
+          -0.07999999821186066,
+          0.029999999329447746,
+          0.10999999940395355,
+          0.1550000011920929,
+          0.17000000178813934
+        ],
+        [
+          -0.125,
+          -0.0,
+          0.07999999821186066,
+          0.125,
+          0.125
+        ],
+        [
+          -0.17000000178813934,
+          -0.05999999865889549,
+          0.014999999664723873,
+          0.05999999865889549,
+          0.07999999821186066
+        ],
+        [
+          -0.2150000035762787,
+          -0.1550000011920929,
+          -0.09000000357627869,
+          -0.029999999329447746,
+          0.029999999329447746
+        ]
+      ],
+      "max": 0.1953277438879013,
+      "min": 0.191694974899292,
+      "pass": true,
+      "peak": 0.008305031806230545,
+      "residual": [
+        [
+          0.0020000040531158447,
+          -0.001999996602535248,
+          0.0010000020265579224
+        ],
+        [
+          0.0020000003278255463,
+          -0.001999996602535248,
+          -0.0020000003278255463
+        ],
+        [
+          0.001999996602535248,
+          -0.001999996602535248,
+          0.0010000020265579224
+        ],
+        [
+          0.0020000040531158447,
+          -0.0009999992325901985,
+          -0.0020000003278255463
+        ],
+        [
+          0.0020000003278255463,
+          -0.0009999992325901985,
+          0.0010000020265579224
+        ],
+        [
+          0.001999996602535248,
+          -0.0009999992325901985,
+          -0.0020000003278255463
+        ],
+        [
+          0.0020000040531158447,
+          0.0,
+          0.0010000020265579224
+        ],
+        [
+          0.0020000003278255463,
+          0.0,
+          -0.0020000003278255463
+        ],
+        [
+          0.001999996602535248,
+          0.0,
+          0.0010000020265579224
+        ]
+      ],
+      "risk": 0,
+      "samples": 37,
+      "used": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "xy": 0.002828427590429783
+    },
+    "elapsedMs": 15117,
+    "frames": 773,
+    "renderRetries": 0
+  },
+  {
+    "task": "interrupted exchange / recover / recheck / finish",
+    "result": "PASS",
+    "time": 87.13122611045839,
+    "elapsedMs": 17023,
+    "frames": 813,
+    "renderRetries": 0
+  },
+  {
+    "task": "changer interlock",
+    "gate": "return",
+    "phase": 2,
+    "pin": 1.0,
+    "stop": 84.25622611045837,
+    "position": "[13.0, -42.0, 2.6000001430511475]",
+    "retries": 2,
+    "result": "PASS",
+    "elapsedMs": 18245,
+    "frames": 848,
+    "renderRetries": 0
+  },
+  {
+    "task": "changer interlock",
+    "gate": "identity",
+    "phase": 5,
+    "pin": 0.0,
+    "stop": 86.45622611045837,
+    "position": "[51.0, 19.0, 2.6000001430511475]",
+    "retries": 2,
+    "result": "PASS",
+    "elapsedMs": 19562,
+    "frames": 881,
+    "renderRetries": 0
+  },
+  {
+    "task": "changer interlock",
+    "gate": "lock",
+    "phase": 6,
+    "pin": 0.5,
+    "stop": 87.13122611045839,
+    "position": "[51.0, -42.0, 2.6000001430511475]",
+    "retries": 2,
+    "result": "PASS",
+    "elapsedMs": 20890,
+    "frames": 916,
+    "renderRetries": 0
+  },
+  {
+    "task": "changer interlock",
+    "gate": "thermal",
+    "phase": 7,
+    "pin": 1.0,
+    "stop": 87.40622611045838,
+    "position": "[51.0, -42.0, 2.6000001430511475]",
+    "retries": 2,
+    "result": "PASS",
+    "elapsedMs": 22103,
+    "frames": 956,
+    "renderRetries": 0
+  },
+  {
+    "task": "reject & cancel",
+    "elapsedMs": 22849,
+    "frames": 958,
+    "renderRetries": 0
+  },
+  {
+    "task": "dialogs",
+    "count": 6,
+    "elapsedMs": 26490,
+    "frames": 963,
+    "renderRetries": 0
+  },
+  {
+    "task": "scroll / zoom / 7 cameras / 4 tabs / seek",
+    "iterations": 224,
+    "updates": 218,
+    "elapsedMs": 30992,
+    "frames": 1181,
+    "renderRetries": 0
+  },
+  {
+    "task": "live scrub",
+    "requests": 240,
+    "updatesDuringDrag": 149,
+    "elapsedMs": 33017,
+    "frames": 1332,
+    "renderRetries": 0
+  },
+  {
+    "task": "manual and auto tool change",
+    "view": "腔内",
+    "cameraPreserved": true,
+    "manual": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "auto": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elapsedMs": 42224,
+    "frames": 2099,
+    "renderRetries": 0
+  },
+  {
+    "task": "door / exhaustion / reset",
+    "stoppedAtGrams": 0.009999999997615815,
+    "elapsedMs": 43192,
+    "frames": 2157,
+    "renderRetries": 0
+  },
+  {
+    "model": "螺旋花器",
+    "layers": 633,
+    "segments": 183659,
+    "changes": 9,
+    "warnings": 0,
+    "simulatedSeconds": 4179.761806988159,
+    "playbackMs": 8208,
+    "updates": 708,
+    "end": "已完成",
+    "elapsedMs": 59145,
+    "frames": 3408,
+    "renderRetries": 0
+  },
+  {
+    "model": "辐条传动轮",
+    "layers": 225,
+    "segments": 195335,
+    "changes": 3,
+    "warnings": 0,
+    "simulatedSeconds": 7760.132524848915,
+    "playbackMs": 15201,
+    "updates": 1203,
+    "end": "已完成",
+    "elapsedMs": 75139,
+    "frames": 4612,
+    "renderRetries": 0
+  },
+  {
+    "model": "九头色阶塔",
+    "layers": 375,
+    "segments": 108829,
+    "changes": 8,
+    "warnings": 0,
+    "simulatedSeconds": 1738.7513103056701,
+    "playbackMs": 3446,
+    "updates": 258,
+    "end": "已完成",
+    "elapsedMs": 79134,
+    "frames": 4871,
+    "renderRetries": 0
+  },
+  {
+    "model": "柔性波纹套",
+    "layers": 150,
+    "segments": 43535,
+    "changes": 3,
+    "warnings": 0,
+    "simulatedSeconds": 1664.1362855937334,
+    "playbackMs": 3293,
+    "updates": 254,
+    "end": "已完成",
+    "elapsedMs": 82823,
+    "frames": 5126,
+    "renderRetries": 0
+  },
+  {
+    "model": "离心叶轮",
+    "layers": 190,
+    "segments": 354073,
+    "changes": 2,
+    "warnings": 0,
+    "simulatedSeconds": 3876.7579677377366,
+    "playbackMs": 7829,
+    "updates": 592,
+    "end": "已完成",
+    "elapsedMs": 91620,
+    "frames": 5719,
+    "renderRetries": 0
+  },
+  {
+    "model": "海岸灯塔",
+    "layers": 613,
+    "segments": 282739,
+    "changes": 167,
+    "warnings": 0,
+    "simulatedSeconds": 3525.2182568746334,
+    "playbackMs": 7081,
+    "updates": 409,
+    "end": "已完成",
+    "elapsedMs": 99939,
+    "frames": 6129,
+    "renderRetries": 0
+  },
+  {
+    "model": "交织灯罩",
+    "layers": 467,
+    "segments": 668951,
+    "changes": 2,
+    "warnings": 0,
+    "simulatedSeconds": 4785.454197802115,
+    "playbackMs": 9634,
+    "updates": 560,
+    "end": "已完成",
+    "elapsedMs": 111108,
+    "frames": 6690,
+    "renderRetries": 0
+  },
+  {
+    "model": "人字齿行星轮组",
+    "layers": 80,
+    "segments": 425199,
+    "changes": 239,
+    "warnings": 0,
+    "simulatedSeconds": 8089.876500331724,
+    "playbackMs": 16060,
+    "updates": 1043,
+    "end": "已完成",
+    "elapsedMs": 128472,
+    "frames": 7734,
+    "renderRetries": 0
+  },
+  {
+    "model": "穹顶回廊",
+    "layers": 533,
+    "segments": 474124,
+    "changes": 2,
+    "warnings": 0,
+    "simulatedSeconds": 5762.567009499935,
+    "playbackMs": 11516,
+    "updates": 756,
+    "end": "已完成",
+    "elapsedMs": 141298,
+    "frames": 8491,
+    "renderRetries": 0
+  },
+  {
+    "model": "九色山脊沙盘",
+    "layers": 116,
+    "segments": 37739,
+    "changes": 8,
+    "warnings": 0,
+    "simulatedSeconds": 8171.669078426431,
+    "playbackMs": 16247,
+    "updates": 997,
+    "end": "已完成",
+    "elapsedMs": 158123,
+    "frames": 9489,
+    "renderRetries": 0
+  },
+  {
+    "model": "九色蜂巢收纳盒",
+    "layers": 204,
+    "segments": 45168,
+    "changes": 1090,
+    "warnings": 0,
+    "simulatedSeconds": 9694.007628938525,
+    "playbackMs": 21020,
+    "updates": 806,
+    "end": "已完成",
+    "elapsedMs": 179991,
+    "frames": 10301,
+    "renderRetries": 0
+  },
+  {
+    "model": "三色苹果",
+    "layers": 713,
+    "segments": 317335,
+    "changes": 378,
+    "warnings": 0,
+    "simulatedSeconds": 4632.706653035599,
+    "playbackMs": 9524,
+    "updates": 327,
+    "end": "已完成",
+    "elapsedMs": 191184,
+    "frames": 10629,
+    "renderRetries": 0
+  },
+  {
+    "task": "finish / reopen / rebuild from snapshot",
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "errors": [],
+    "result": "PASS",
+    "elapsedMs": 197032,
+    "frames": 10784,
+    "renderRetries": 0
+  }
+]

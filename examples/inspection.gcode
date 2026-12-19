@@ -1,0 +1,16 @@
+; Simulation only. Deliberate low travel and unsupported extrusion.
+G21
+G90
+M83
+M109 S220
+G0 X60 Y80 Z0.2 F10000
+G1 X250 E7 F5400
+G1 Y220 E5
+G1 X60 E7
+G1 Y80 E5
+G0 X155 Y70 Z0.1
+G0 Y230
+G0 X60 Y155 Z0.4
+G1 X250 E7 F4200
+G0 Z5
+
