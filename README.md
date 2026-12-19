@@ -94,7 +94,7 @@ Rust Engine (DirectProgram 结构化直通 · rayon 多核并行切片/审校/�
 - **全管线多核并行（`rayon`）**：分层切片、轮廓合并、64 字节缓存行对齐的 GPU `PathItem` 打包（带精确进位的 `f16` 压缩与 `0.42` 折痕平滑法线）、网格碰撞预检与热力评估全线并行化。
 - **阴影贴图缓存与细粒度 UI 状态**：缩放/旋转镜头期间自动复用 `2048×2048` 阴影贴图（零重复绘制）；高频帧数据通过 `ValueNotifier` 局部刷新，不触发整棵 Widget 树重建。
 
-> 每次 Push / PR 都会在 GitHub Actions 的 **macOS Apple Silicon (`macos-14`)** 与 **Windows (`windows-latest`)** 上自动执行 `perf_check` 性能基准、59 项 Rust 测试、Flutter 测试与实机离屏渲染校验，实时报告直接输出至 Actions Job Summary。
+> 每次 Push / PR 都会在 GitHub Actions 的 **macOS Apple Silicon (`macos-latest`)** 与 **Windows (`windows-latest`)** 上自动执行 `perf_check` 性能基准、59 项 Rust 测试、Flutter 测试与实机离屏渲染校验，实时报告直接输出至 Actions Job Summary。
 
 ---
 
