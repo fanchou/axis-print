@@ -171,9 +171,13 @@ impl Engine {
 mod tests {
     use super::*;
     fn temp() -> std::path::PathBuf {
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static SEQ: AtomicU64 = AtomicU64::new(0);
+        let id = SEQ.fetch_add(1, Ordering::Relaxed);
         std::env::temp_dir().join(format!(
-            "axis-resume-{}-{}",
+            "axis-resume-{}-{}-{}",
             std::process::id(),
+            id,
             std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
                 .unwrap()
