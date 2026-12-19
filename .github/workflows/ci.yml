@@ -29,10 +29,9 @@ jobs:
         with:
           workspaces: native
 
-      - name: Install Flutter 3.47.1
+      - name: Install latest stable Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.47.1'
           channel: 'stable'
           cache: true
 
@@ -103,10 +102,9 @@ jobs:
         with:
           workspaces: native
 
-      - name: Install Flutter 3.47.1
+      - name: Install latest stable Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.47.1'
           channel: 'stable'
           cache: true
 

@@ -108,7 +108,7 @@ Rust Engine (DirectProgram 结构化直通 · rayon 多核并行切片/审校/�
 ### 从源码构建
 
 #### macOS（Apple Silicon / Intel）
-前置依赖：Xcode 命令行工具、Rust 工具链、Flutter `3.47.1`。
+前置依赖：Xcode 命令行工具、Rust 工具链、最新稳定版 Flutter（`stable`）。
 
 ```bash
 chmod +x build-macos.sh package-macos.sh
@@ -118,7 +118,7 @@ chmod +x build-macos.sh package-macos.sh
 ```
 
 #### Windows x64
-前置依赖：Visual Studio 桌面 C++ 工作负载、Windows SDK、Rust MSVC 工具链、Flutter `3.47.1`。
+前置依赖：Visual Studio 桌面 C++ 工作负载、Windows SDK、Rust MSVC 工具链、最新稳定版 Flutter（`stable`）。
 
 ```powershell
 ./build.ps1
