@@ -836,6 +836,7 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
         'dy': dy,
         'color': color,
         'trails': trails,
+        'playing': playing,
         'dry': dry,
         'single': single,
         'door': door,

@@ -28,6 +28,7 @@ pub struct View {
     pub single: bool,
     pub color: usize,
     pub trails: bool,
+    pub playing: bool,
     pub dry: [u32; 2],
 }
 impl Default for View {
@@ -51,6 +52,7 @@ impl Default for View {
             single: false,
             color: 0,
             trails: false,
+            playing: false,
             dry: [0; 2],
         }
     }
@@ -518,6 +520,7 @@ pub struct Renderer {
     objs_scratch: Vec<Item>,
     targets: Option<Targets>,
     shadow_key: Option<ShadowKey>,
+    tip_cam: Option<(u64, f64, Vec3)>,
     job_gen: u64,
     paths_gen: u64,
     #[cfg(target_os = "windows")]
@@ -873,6 +876,7 @@ impl Renderer {
             objs_scratch: Vec::with_capacity(4096),
             targets: None,
             shadow_key: None,
+            tip_cam: None,
             job_gen: 1,
             paths_gen: 1,
             #[cfg(target_os = "windows")]
@@ -891,6 +895,7 @@ impl Renderer {
         self.surface_buf = None;
         self.paths = None;
         self.shadow_key = None;
+        self.tip_cam = None;
         self.job_gen = self.job_gen.wrapping_add(1);
         self.paths_gen = self.paths_gen.wrapping_add(1);
     }
@@ -1097,12 +1102,59 @@ impl Renderer {
             (0, offsets[i + 1])
         };
         let tip = vec3(pos.x - 165., pos.y - 160., 0.);
+        let cam_tip = if v.view == 2 {
+            if !v.playing {
+                self.tip_cam = Some((self.job_gen, t, tip));
+                tip
+            } else {
+                match self.tip_cam {
+                    Some((gen, last_t, prev)) if gen == self.job_gen => {
+                        let dt_sim = (t - last_t).abs();
+                        if dt_sim <= 1e-6 {
+                            prev
+                        } else {
+                            // At high playback speeds (e.g. 16x-512x), track a sliding
+                            // time-window centroid so rapid circular/zigzag extrusion never
+                            // shakes the nozzle camera; at <=2x follow the nozzle smoothly 1:1.
+                            let win = if dt_sim > 0.08 {
+                                (dt_sim * 6.0).clamp(0.5, 8.0)
+                            } else {
+                                0.0
+                            };
+                            let goal = if win > 0.0 {
+                                const SAMPLES: usize = 12;
+                                let mut sum = Vec3::ZERO;
+                                for k in 0..SAMPLES {
+                                    let ts = (t - win * (k as f64) / (SAMPLES as f64)).max(0.0);
+                                    let (_, _, p, _) = j.at(ts);
+                                    sum += vec3(p.x - 165., p.y - 160., 0.);
+                                }
+                                sum / SAMPLES as f32
+                            } else {
+                                tip
+                            };
+                            let alpha = if dt_sim > 0.08 { 0.08 } else { 0.24 };
+                            let next = prev.lerp(goal, alpha);
+                            self.tip_cam = Some((self.job_gen, t, next));
+                            next
+                        }
+                    }
+                    _ => {
+                        self.tip_cam = Some((self.job_gen, t, tip));
+                        tip
+                    }
+                }
+            }
+        } else {
+            self.tip_cam = None;
+            tip
+        };
         let (mut target, size) = match v.view {
             1 => (
                 vec3(0., 0., if v.ams { 79. } else { -105. }),
                 if v.ams { 1245. } else { 820. },
             ),
-            2 => (tip - Vec3::Z * 5., 108.),
+            2 => (cam_tip - Vec3::Z * 5., 108.),
             3 => (vec3(0., 0., -pos.z), 440.),
             4 => (
                 (j.span[0] + j.span[1]) * 0.5 - vec3(165., 160., pos.z),
