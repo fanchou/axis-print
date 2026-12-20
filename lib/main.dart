@@ -477,7 +477,8 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
       time = 0,
       rate = 64;
   String error = '', fault = '';
-  Size size = Size.zero;
+  Size size = Size.zero, renderSize = Size.zero;
+  int resizeSettleAt = 0;
   List<String> stock = List.filled(9, 'PLA')..[7] = 'TPU 75A';
   List<double> grams = List.filled(9, 1000.0);
   List<int> dry = [0, 0];
@@ -779,7 +780,7 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
         busy) {
       return;
     }
-    if (!playing && !dirty && refineAt == 0) return;
+    if (!playing && !dirty && refineAt == 0 && resizeSettleAt == 0) return;
     final dt = ((now - previous) * .000001).clamp(0.0, .12);
     previous = now;
     final flow = clockwork!;
@@ -792,6 +793,13 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
     if (refineAt != 0 && now >= refineAt) {
       refineAt = 0;
       dirty = true;
+    }
+    if (resizeSettleAt != 0 && now >= resizeSettleAt) {
+      resizeSettleAt = 0;
+      if (renderSize != size) {
+        renderSize = size;
+        dirty = true;
+      }
     }
     if (!dirty || busy) return;
     busy = true;
@@ -809,9 +817,10 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
     final desired = revision;
     final checkStock = enforcing && seek.isEmpty && flow.demo == null;
     final started = watch.elapsedMilliseconds;
+    final targetSize = renderSize.isEmpty ? size : renderSize;
     final (w, h) = gpuNative
-        ? gpuFrameSize(size)
-        : frameSize(size, moving: moving, playing: playing);
+        ? gpuFrameSize(targetSize)
+        : frameSize(targetSize, moving: moving, playing: playing);
     final request = {
       'op': 'draw',
       'w': w,
@@ -827,7 +836,7 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
         'view': camera,
         'surface': surface,
         'finish': finish,
-        'pixels': math.min(size.height, h.toDouble()),
+        'pixels': math.min(targetSize.height, h.toDouble()),
         'fast': moving,
         'yaw': yaw,
         'pitch': pitch,
@@ -1288,11 +1297,20 @@ class _ConsoleState extends State<Console> with SingleTickerProviderStateMixin {
   Widget viewport() => LayoutBuilder(
     builder: (_, box) {
       if (size != box.biggest) {
-        if (!size.isEmpty && hasFrame && !useGpuTexture) {
-          refineAt = watch.elapsedMicroseconds + 165000;
-        }
         size = box.biggest;
-        dirty = true;
+        if (renderSize.isEmpty || !hasFrame) {
+          renderSize = size;
+          resizeSettleAt = 0;
+          dirty = true;
+        } else if (useGpuTexture) {
+          // Keep existing DXGI/Metal GPU surface & render targets intact while
+          // dragging the window edge; resize cleanly once 220 ms after settling.
+          resizeSettleAt = watch.elapsedMicroseconds + 220000;
+        } else {
+          renderSize = size;
+          refineAt = watch.elapsedMicroseconds + 165000;
+          dirty = true;
+        }
       }
       return ClipRect(
         child: Stack(

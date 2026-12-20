@@ -193,6 +193,17 @@ class AxisTextureBridge {
         return &e;
       }
     }
+    // Bound VRAM cache to at most 2 entries, evicting the oldest non-active size.
+    if (gpu_cache_.size() >= 2) {
+      std::lock_guard<std::mutex> lock(mtx_);
+      for (auto it = gpu_cache_.begin(); it != gpu_cache_.end();) {
+        if (it->handle != active_handle_) {
+          it = gpu_cache_.erase(it);
+        } else {
+          ++it;
+        }
+      }
+    }
     D3D11_TEXTURE2D_DESC desc{};
     desc.Width = static_cast<UINT>(w);
     desc.Height = static_cast<UINT>(h);
@@ -233,7 +244,12 @@ class AxisTextureBridge {
         wrapped_dims_.first == w && wrapped_dims_.second == h) {
       return true;
     }
-    wrapped_src_.Reset();
+    if (wrapped_src_) {
+      wrapped_src_.Reset();
+      if (d3d11_ctx_) {
+        d3d11_ctx_->Flush();
+      }
+    }
     cached_d3d12_res_ = nullptr;
     wrapped_dims_ = {0, 0};
     D3D11_RESOURCE_FLAGS flags{};
@@ -265,6 +281,9 @@ class AxisTextureBridge {
     auto* queue = static_cast<ID3D12CommandQueue*>(d3d12_queue);
     auto* res = static_cast<ID3D12Resource*>(d3d12_resource);
     if (!self->EnsureD3D11On12(dev, queue)) {
+      return 0;
+    }
+    if (self->d3d11_device_->GetDeviceRemovedReason() != S_OK) {
       return 0;
     }
     if (!self->EnsureWrappedSource(res, w, h)) {
