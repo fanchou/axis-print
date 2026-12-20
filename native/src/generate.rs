@@ -778,7 +778,7 @@ pub(crate) fn sample_direct(id: usize, p: &Profile) -> Result<DirectProgram, Str
             let mut path = Path::direct_chunk(p, init_tool, (hi - lo) * 400);
             let walls = if id == 1 { 4 } else { 2 };
             let bottom_layers = if id == 0 {
-                (1.68 / p.height).round().max(3.) as usize
+                (1.2 / p.height).round().max(3.) as usize
             } else {
                 0
             };
@@ -817,59 +817,35 @@ pub(crate) fn sample_direct(id: usize, p: &Profile) -> Result<DirectProgram, Str
                     }
                 }
                 if id == 0 && i < bottom_layers {
-                    // Solid watertight vase floor with alternating ±45° rectilinear hatch
-                    // clipped cleanly inside the inner fluted perimeter wall.
-                    let step = p.nozzle[k] * 1.02;
-                    let fill_inset = (walls as f32 - 0.35) * p.nozzle[k] * 1.05;
-                    let (sin_a, cos_a) = if i % 2 == 0 {
-                        std::f32::consts::FRAC_PI_4.sin_cos()
-                    } else {
-                        (-std::f32::consts::FRAC_PI_4).sin_cos()
-                    };
-                    let mut rot_poly = Vec::with_capacity(count);
-                    let (mut y_min, mut y_max) = (f32::INFINITY, f32::NEG_INFINITY);
-                    for &(a, dir) in &angles[..count] {
-                        let r = (base_r0 + 5.2 * (a * 14. - t * 18.).cos() - fill_inset).max(0.5);
-                        let local = dir * r;
-                        let rx = local.x * cos_a - local.y * sin_a;
-                        let ry = local.x * sin_a + local.y * cos_a;
-                        y_min = y_min.min(ry);
-                        y_max = y_max.max(ry);
-                        rot_poly.push(vec2(rx, ry));
-                    }
-                    let mut xs = Vec::with_capacity(16);
-                    let mut y = y_min + step * 0.5;
-                    let mut row = 0usize;
-                    while y < y_max {
-                        xs.clear();
-                        for idx in 0..rot_poly.len() {
-                            let p0 = rot_poly[idx];
-                            let p1 = rot_poly[(idx + 1) % rot_poly.len()];
-                            if (p0.y <= y && p1.y > y) || (p1.y <= y && p0.y > y) {
-                                let frac = (y - p0.y) / (p1.y - p0.y);
-                                xs.push(p0.x + frac * (p1.x - p0.x));
-                            }
+                    // Solid watertight concentric vase floor that conforms to the
+                    // fluted inner wall and decays smoothly to the center with zero
+                    // long travel hops (keeping stringing index at 0 / 100).
+                    let step = p.nozzle[k] * 0.95;
+                    let start_inset = walls as f32 * p.nozzle[k] * 1.05;
+                    let max_r = (base_r0 - start_inset).max(1.);
+                    let mut ring_idx = 0usize;
+                    loop {
+                        let r_c = max_r - ring_idx as f32 * step;
+                        if r_c < 0.35 {
+                            break;
                         }
-                        xs.sort_by(|a, b| a.total_cmp(b));
-                        let pairs = xs.len() / 2;
-                        for pi in 0..pairs {
-                            let idx = if row % 2 == 1 { pairs - 1 - pi } else { pi };
-                            let (mut x0, mut x1) = (xs[idx * 2], xs[idx * 2 + 1]);
-                            if x1 - x0 < 0.25 {
-                                continue;
-                            }
-                            if row % 2 == 1 {
-                                std::mem::swap(&mut x0, &mut x1);
-                            }
-                            let w0 = center
-                                + vec2(x0 * cos_a + y * sin_a, -x0 * sin_a + y * cos_a);
-                            let w1 = center
-                                + vec2(x1 * cos_a + y * sin_a, -x1 * sin_a + y * cos_a);
-                            path.go(w0, z, false)?;
-                            path.go(w1, z, true)?;
+                        let amp = 5.2 * ((r_c - 4.).max(0.) / (max_r - 4.).max(1.)).clamp(0., 1.);
+                        let segs = if r_c > 16. {
+                            count
+                        } else {
+                            ((r_c * 4.5).round() as usize).clamp(16, count)
+                        };
+                        for j in 0..=segs {
+                            let (a, dir) = if segs == count {
+                                angles[j]
+                            } else {
+                                let a = j as f32 / segs as f32 * TAU;
+                                (a, Vec2::from_angle(a))
+                            };
+                            let r = (r_c + amp * (a * 14. - t * 18.).cos()).max(0.2);
+                            path.go(center + dir * r, z, j > 0 || ring_idx > 0)?;
                         }
-                        y += step;
-                        row += 1;
+                        ring_idx += 1;
                     }
                 }
                 if id == 1 {
