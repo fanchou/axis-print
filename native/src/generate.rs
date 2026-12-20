@@ -777,8 +777,12 @@ pub(crate) fn sample_direct(id: usize, p: &Profile) -> Result<DirectProgram, Str
             let init_tool = if lo == 0 { 0 } else { tool(lo - 1) };
             let mut path = Path::direct_chunk(p, init_tool, (hi - lo) * 400);
             let walls = if id == 1 { 4 } else { 2 };
+            // Use an even number of solid bottom layers (default 6 layers = 1.44 mm) so
+            // alternating outside-in / inside-out concentric rings start and end right
+            // next to the previous layer's endpoint (0 mm cross-vase travel -> 0 stringing).
             let bottom_layers = if id == 0 {
-                (1.2 / p.height).round().max(3.) as usize
+                let raw = (1.44 / p.height).round().max(4.) as usize;
+                raw + (raw % 2)
             } else {
                 0
             };
@@ -798,7 +802,46 @@ pub(crate) fn sample_direct(id: usize, p: &Profile) -> Result<DirectProgram, Str
                 } else {
                     0.
                 };
-                for wall in 0..walls {
+                let inside_out = id == 0 && i < bottom_layers && i % 2 == 1;
+                let emit_vase_floor = |path: &mut Path<'_>, rev: bool| -> Result<(), String> {
+                    let step = p.nozzle[k] * 0.95;
+                    let start_inset = walls as f32 * p.nozzle[k] * 1.05;
+                    let max_r = (base_r0 - start_inset).max(1.);
+                    let ring_count = ((max_r - 0.35) / step).floor().max(0.) as usize + 1;
+                    for order in 0..ring_count {
+                        let ring_idx = if rev { ring_count - 1 - order } else { order };
+                        let r_c = max_r - ring_idx as f32 * step;
+                        if r_c < 0.35 {
+                            continue;
+                        }
+                        let amp = 5.2 * ((r_c - 4.).max(0.) / (max_r - 4.).max(1.)).clamp(0., 1.);
+                        let segs = if r_c > 16. {
+                            count
+                        } else {
+                            ((r_c * 4.5).round() as usize).clamp(16, count)
+                        };
+                        for j in 0..=segs {
+                            let (a, dir) = if segs == count {
+                                angles[j]
+                            } else {
+                                let a = j as f32 / segs as f32 * TAU;
+                                (a, Vec2::from_angle(a))
+                            };
+                            let r = (r_c + amp * (a * 14. - t * 18.).cos()).max(0.2);
+                            path.go(center + dir * r, z, j > 0 || order > 0)?;
+                        }
+                    }
+                    Ok(())
+                };
+                if inside_out {
+                    emit_vase_floor(&mut path, true)?;
+                }
+                for wall_ord in 0..walls {
+                    let wall = if inside_out {
+                        walls - 1 - wall_ord
+                    } else {
+                        wall_ord
+                    };
                     let inset = wall as f32 * p.nozzle[k] * 1.05;
                     for (j, &(a, dir)) in angles.iter().enumerate() {
                         let r = match id {
@@ -816,37 +859,8 @@ pub(crate) fn sample_direct(id: usize, p: &Profile) -> Result<DirectProgram, Str
                         path.go(center + dir * r, z, j > 0)?;
                     }
                 }
-                if id == 0 && i < bottom_layers {
-                    // Solid watertight concentric vase floor that conforms to the
-                    // fluted inner wall and decays smoothly to the center with zero
-                    // long travel hops (keeping stringing index at 0 / 100).
-                    let step = p.nozzle[k] * 0.95;
-                    let start_inset = walls as f32 * p.nozzle[k] * 1.05;
-                    let max_r = (base_r0 - start_inset).max(1.);
-                    let mut ring_idx = 0usize;
-                    loop {
-                        let r_c = max_r - ring_idx as f32 * step;
-                        if r_c < 0.35 {
-                            break;
-                        }
-                        let amp = 5.2 * ((r_c - 4.).max(0.) / (max_r - 4.).max(1.)).clamp(0., 1.);
-                        let segs = if r_c > 16. {
-                            count
-                        } else {
-                            ((r_c * 4.5).round() as usize).clamp(16, count)
-                        };
-                        for j in 0..=segs {
-                            let (a, dir) = if segs == count {
-                                angles[j]
-                            } else {
-                                let a = j as f32 / segs as f32 * TAU;
-                                (a, Vec2::from_angle(a))
-                            };
-                            let r = (r_c + amp * (a * 14. - t * 18.).cos()).max(0.2);
-                            path.go(center + dir * r, z, j > 0 || ring_idx > 0)?;
-                        }
-                        ring_idx += 1;
-                    }
+                if id == 0 && i < bottom_layers && !inside_out {
+                    emit_vase_floor(&mut path, false)?;
                 }
                 if id == 1 {
                     for &v in &spoke_dirs {
